@@ -1,0 +1,9 @@
+name: Deploy
+on: push
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SECRET_TOKEN: "hardcoded-deploy-token-12345"
+    steps:
+      - run: echo "deploying"
